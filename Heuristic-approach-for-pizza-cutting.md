@@ -20,9 +20,9 @@
 * Continue until pizza have at least one minority ingradient.
 
 ## Fifth step: analyse what we have in the end
-* We have List<List<List<Cell>>> - it's means that we hawe all variants of transposal all available variants for cutting pizza.
+* We have > List<List<List<Cell>>> - it's means that we hawe all variants of transposal all available variants for cutting pizza.
 * For each variant checks cells that left in main pizza and wasnt cutted.
 * Found variant with minimun cells in pizza (in ideal it shoud be zero value).
-* Mark this variant as optimal and get his List<List<Cells>>.
-* Use founded List<List<Cell>> as base object for output file formater.
+* Mark this variant as optimal and get his > List<List<Cells>>.
+* Use founded > List<List<Cell>> as base object for output file formater.
 * Enjoy your work.
