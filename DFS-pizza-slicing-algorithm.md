@@ -3,8 +3,8 @@ According to the last one discussion, the most efficient algorithm for the pizza
 Step as an entity is an amount of a pizza cells, that can be added to a slice of a pizza or a pizza cell.
 Step as an action is a process of 
 
-* adding cells to a start cell
-* adding cells to a slice
-* merging a slice to another slice
+* adding cells to a start cell or a start slice
+* validate generated slice according to the pizza slicing instructions
+* if validation passed -> cutting the start cell with added cells from the pizza
 
 [Diagrams on the draw.io](https://drive.google.com/file/d/0Bx7QUcP3ps_TcDg3eUxHajlvTWs/view?usp=sharing)
