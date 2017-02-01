@@ -25,4 +25,5 @@ I would like to express my gratitude to:
 * Vadim Klindukhov - participating in coding
 * Mariia Perepelytsia - organisational aspects
 * Yaroslav Tuzhans'kij - participating in coding
+
 Special thanks to Svytoslav Huk for active participating in all the stages of the algorithm design to coding during the whole last weekend.
