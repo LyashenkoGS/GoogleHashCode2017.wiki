@@ -22,8 +22,9 @@ What can be better:
 
 ## Acknowledgment
 I would like to express my gratitude to:
+
+* Mariia Perepelytsia - organisational aspects,participating in the algorithm design
 * Vadim Klindukhov - participating in coding
-* Mariia Perepelytsia - organisational aspects
 * Yaroslav Tuzhans'kij - participating in coding
 
 Special thanks to Svytoslav Huk for active participating in all the stages of the algorithm design to coding during the whole last weekend.
